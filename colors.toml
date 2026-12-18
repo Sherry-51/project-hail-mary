@@ -1,0 +1,46 @@
+# ============================================================
+# PROJECT HAIL MARY — deep-space navy, Astrophage amber,
+# Tau Ceti cyan, and warm starlight cream for long coding nights.
+# ============================================================
+
+mode = "dark"
+
+# Core accents
+accent = "#f5b94a"
+selection = "#22364f"
+muted = "#7b8ca3"
+
+# Surfaces: the dark between stars
+background = "#080c15"
+dark_background = "#05080f"
+darker_background = "#03050a"
+lighter_background = "#121b2b"
+
+# Type: warm starlight on shadowed hull
+foreground = "#f4ead8"
+dark_foreground = "#8496ad"
+light_foreground = "#d9d8d2"
+bright_foreground = "#fff7e8"
+
+# Terminal palette
+red = "#ff6f6f"
+yellow = "#f3c86b"
+orange = "#ff9d57"
+green = "#7bd88f"
+cyan = "#66d5e8"
+blue = "#70aeff"
+magenta = "#d69bf0"
+brown = "#a47758"
+
+bright_red = "#ff9292"
+bright_yellow = "#ffdf9e"
+bright_green = "#9fe9ac"
+bright_cyan = "#98e7f2"
+bright_blue = "#9bc7ff"
+bright_magenta = "#e8b9fa"
+
+# Hyprland window chrome: Astrophage amber into Tau Ceti cyan
+hyprland_active_border = "rgba(f5b94aee) rgba(66d5e8dd) 45deg"
+hyprland_inactive_border = "rgba(3a4a63aa)"
+active_border_color = "#f5b94a"
+active_tab_background = "#f5b94a"
